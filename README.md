@@ -49,10 +49,10 @@ Solvent cleaning	                    - Acetone / IPA – removes oil and organic
 DI-water rinse	                      - Removes soluble chemical residues
 
 
-SC-1 cleaning	                       - Removes organic residues and particles
+SC-1 cleaning	                       - Removes organic residues and particles(NH₄OH,H₂O₂,H₂O)
 
 
-SC-2 cleaning	                       - Removes metallic contamination
+SC-2 cleaning	                       - Removes metallic contamination(HCL,H₂O₂,H₂O)
 
 
 Final rinse / drying	                - DI-water rinse and spin drying / N₂ drying
